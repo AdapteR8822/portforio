@@ -1,0 +1,40 @@
+name: お知らせを更新
+
+on:
+  schedule:
+    # 日本時間の 3:17、9:17、15:17、21:17
+    - cron: "17 0,6,12,18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: update-news
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - run: python tools/update_news.py
+      - name: 変更があれば保存して公開
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add index.html assets/img
+          if git diff --cached --quiet; then
+            echo "変更はありません"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "お知らせを最新の投稿に更新"
+          git push
+          # Actionsからのpushではサイトが更新されないため、公開処理を呼び出す
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
