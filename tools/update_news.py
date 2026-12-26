@@ -109,30 +109,26 @@ def save_image(url, path):
     image = canvas.convert("RGB")
     image.thumbnail((800, 1200), Image.LANCZOS)
     image.save(path, quality=86, method=6)
-    return image.size
 
 
-def card(source, post, size):
+def card(source, post):
     date = post["date"].astimezone(JST)
-    if size:
-        picture = (
-            f'<img src="assets/img/news-{source.lower()}.webp" alt="" '
-            f'width="{size[0]}" height="{size[1]}" loading="lazy" />'
-        )
+    if post["image"]:
+        picture = f'<img src="images/news-{source.lower()}.webp" alt="" loading="lazy" />'
     else:
-        picture = f'<span class="card__blank" aria-hidden="true">{source}</span>'
+        picture = f'<span class="card-blank" aria-hidden="true">{source}</span>'
     return f"""
-          <a class="card news-card" href="{html.escape(post["url"])}" target="_blank" rel="noopener">
-            <span class="card__image">{picture}</span>
-            <div class="news-card__body">
-              <p class="news-card__meta">
-                <span class="news-card__source">{source}</span
-                ><time datetime="{date:%Y-%m-%d}">{date:%Y.%m.%d}</time>
-              </p>
-              <h3 class="news-card__title">{html.escape(post["title"])}</h3>
-            </div>
-          </a>
-          """
+            <a class="card news-item" href="{html.escape(post["url"])}" target="_blank" rel="noopener">
+              <span class="card-image">{picture}</span>
+              <div class="news-item-body">
+                <p class="news-item-meta">
+                  <span class="news-item-source">{source}</span>
+                  <time datetime="{date:%Y-%m-%d}">{date:%Y.%m.%d}</time>
+                </p>
+                <h3 class="news-item-title">{html.escape(post["title"])}</h3>
+              </div>
+            </a>
+            """
 
 
 def main():
@@ -152,10 +148,9 @@ def main():
             if post["date"].astimezone(JST).date() < shown:
                 print(f"{source}: 今より新しい投稿なし")
                 continue
-            size = None
             if post["image"]:
-                size = save_image(post["image"], ROOT / f"assets/img/news-{key}.webp")
-            new = card(source, post, size)
+                save_image(post["image"], ROOT / f"images/news-{key}.webp")
+            new = card(source, post)
             page = pattern.sub(lambda m: m[1] + new + m[2], page)
             print(f"{source}: {post['url']} に更新")
         except Exception as error:  # 1つ失敗しても、ほかのサービスは更新する

@@ -15,17 +15,16 @@
       content="手書きでつながる、新しいセルフオーダーの体験。セルフオーダー端末のUI/UXデザイン。"
     />
     <meta property="og:url" content="https://adapter8822.github.io/portforio/picks.html" />
-    <meta property="og:image" content="https://adapter8822.github.io/portforio/assets/img/ogp.jpg" />
+    <meta property="og:image" content="https://adapter8822.github.io/portforio/images/ogp.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="assets/img/favicon.png" />
+    <link rel="icon" href="images/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Outfit:wght@500;600;700&display=swap"
     />
-    <link rel="stylesheet" href="assets/css/style.css" />
-    <script src="assets/js/main.js" defer></script>
+    <link rel="stylesheet" href="css/style.css" />
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-84LYPJ6MP8"></script>
     <script>
@@ -38,295 +37,316 @@
     </script>
   </head>
   <body class="theme-picks">
-    <a class="skip-link" href="#main">本文へ移動</a>
-    <header class="site-header">
-      <div class="site-header__inner">
-        <a class="site-logo" href="index.html">adapter Portfolio</a>
-        <nav class="site-nav" aria-label="メインメニュー">
-          <ul>
-            <li><a href="index.html#news">News</a></li>
-            <li><a href="index.html#works" aria-current="true">UI / UX</a></li>
-            <li><a href="index.html#games">Games</a></li>
-            <li><a href="index.html#mv">MV</a></li>
-            <li><a href="index.html#other">Other</a></li>
-            <li><a href="index.html#profile">Profile</a></li>
-          </ul>
-        </nav>
-      </div>
-    </header>
+    <div class="wrapper">
+      <a class="skip-link" href="#main">本文へ移動</a>
+      <!-- ヘッダー情報 -->
+      <header class="header">
+        <div class="header-inner">
+          <p class="logo"><a href="index.html">adapter Portfolio</a></p>
+          <nav class="nav" aria-label="メインメニュー">
+            <ul>
+              <li><a href="index.html#news">News</a></li>
+              <li><a href="index.html#works" aria-current="true">UI / UX</a></li>
+              <li><a href="index.html#games">Games</a></li>
+              <li><a href="index.html#mv">MV</a></li>
+              <li><a href="index.html#other">Other</a></li>
+              <li><a href="index.html#profile">Profile</a></li>
+            </ul>
+          </nav>
+        </div>
+      </header>
 
-    <main class="main main--work" id="main">
-      <section class="work-hero">
-        <ul class="tags">
-          <li class="tag">UIデザイン</li>
-          <li class="tag">既存サービスの改善</li>
-        </ul>
-        <h1 class="is-en">Picks</h1>
-        <p class="work-hero__catch">手書きでつながる、新しいセルフオーダーの体験</p>
-        <img
-          class="work-hero__image"
-          src="assets/img/picks.webp"
-          alt="Picksのメイン画像"
-          width="1920"
-          height="1080"
-          fetchpriority="high"
-        />
-      </section>
-      <section class="work-info fade-in" aria-label="作品の情報">
-        <p class="work-info__text">
-          セルフオーダー端末の中に手書きコメントで関わりを持つセルフオーダー型サービスのUI/UXを作成しました。
-        </p>
-        <dl class="work-info__table">
-          <div>
-            <dt>制作種別</dt>
-            <dd>大学の演習課題</dd>
-          </div>
-          <div>
-            <dt>課題内容</dt>
-            <dd>セルフオーダーシステムのサービス改善</dd>
-          </div>
-          <div>
-            <dt>制作期間</dt>
-            <dd>8週間</dd>
-          </div>
-          <div>
-            <dt>制作人数</dt>
-            <dd>個人製作</dd>
-          </div>
-          <div>
-            <dt>使用ツール</dt>
-            <dd>Figma，CLIP STUDIO PAINT，Claude</dd>
-          </div>
-        </dl>
-      </section>
-      <section class="section fade-in">
-        <header class="section-heading">
-          <p class="section-label">BACKGROUND</p>
-          <h2 class="section-title">グループワーク調査</h2>
-        </header>
-        <div class="media">
-          <p class="text">
-            セルフオーダー端末を導入している店舗について、客層・混雑時間帯・利用シーンをグループで整理した。<br />その結果、ファミリーレストランでは高齢者の利用する機会が多いことに着目し、高齢者の利用実態やセルフオーダー端末に対する課題を調査した。
-          </p>
+      <!-- メイン情報 -->
+      <main class="main main-work" id="main">
+        <section class="work-hero">
+          <ul class="tags">
+            <li class="tag">UIデザイン</li>
+            <li class="tag">既存サービスの改善</li>
+          </ul>
+          <h1 class="is-en">Picks</h1>
+          <p class="work-hero-catch">手書きでつながる、新しいセルフオーダーの体験</p>
           <img
-            class="cover"
-            src="assets/img/picks-research.webp"
-            alt="セルフオーダー端末の写真を並べて整理したボード"
-            width="1034"
-            height="606"
-            style="--ratio: 620 / 364"
-            loading="lazy"
+            class="work-hero-image"
+            src="images/picks.webp"
+            alt="Picksのメイン画像"
+            fetchpriority="high"
           />
-        </div>
-        <div class="concept">
-          <p class="concept__label">CONCEPT</p>
-          <p class="concept__text">
-            独居高齢者の食事実態を調査し、高齢者が使いやすく食事体験を楽しめるセルフオーダー端末を提案する
+        </section>
+        <section class="work-info fade-in" aria-label="作品の情報">
+          <p class="work-info-text">
+            セルフオーダー端末の中に手書きコメントで関わりを持つセルフオーダー型サービスのUI/UXを作成しました。
           </p>
-        </div>
-      </section>
-      <section class="section fade-in">
-        <header class="section-heading">
-          <p class="section-label">RESEARCH</p>
-          <h2 class="section-title">高齢者の大多数が日常的に孤食状態</h2>
-        </header>
-        <ul class="grid grid--3 grid--g24">
-          <li class="stat">
-            <p class="stat__number">81.7%</p>
-            <p>65歳以上 女性<br />毎日ほぼ全ての食事を一人で食べている</p>
-          </li>
-          <li class="stat">
-            <p class="stat__number">87.9%</p>
-            <p>65歳以上 男性<br />毎日ほぼ全ての食事を一人で食べている</p>
-          </li>
-          <li class="stat">
-            <p class="stat__number">約6割</p>
-            <p>シニア層の約6割が月に1回以上利用<br />ファミレスは生活に密着した存在</p>
-          </li>
-        </ul>
-        <ul class="source">
-          <li>出典：JAGES（日本老年学的評価研究）分析結果（2015年11月）</li>
-          <li>出典：シニア層におけるファミリーレストラン利用実態調査（東京圏エリア居住の60〜79才男女）</li>
-        </ul>
-      </section>
-      <section class="section fade-in">
-        <header class="section-heading">
-          <p class="section-label">INSIGHT</p>
-          <h2 class="section-title">人のぬくもりを感じられることに価値がある！</h2>
-        </header>
-        <div class="media media--reverse">
-          <img
-            class="cover"
-            src="assets/img/picks-insight.webp"
-            alt="リサーチとインサイトをまとめた図。セルフオーダーと手書きコメントを組み合わせる"
-            width="1240"
-            height="698"
-            style="--ratio: 620 / 349"
-            loading="lazy"
-          />
-          <p class="text">
-            高齢者にとってファミリーレストランは、店員との会話や気遣いを通して人とのつながりを感じられる場所でもある。セルフオーダー端末の導入により、食事体験が機械的になってしまう課題がある。そこで、手書きコメントを通して店員の気配や思いを感じられるセルフオーダー体験を提案した。
-          </p>
-        </div>
-      </section>
-      <section class="section fade-in">
-        <header class="section-heading">
-          <p class="section-label">FLOW</p>
-          <h2 class="section-title">利用の流れ</h2>
-        </header>
-        <ol class="grid grid--3 grid--g24">
-          <li class="panel">
-            <span class="panel__number">01</span>
-            <h3 class="panel__title">慣れた導線はそのまま</h3>
-            <p class="note">注文開始 → メニュー選択</p>
+          <dl class="work-info-table">
+            <div>
+              <dt>制作種別</dt>
+              <dd>大学の演習課題</dd>
+            </div>
+            <div>
+              <dt>課題内容</dt>
+              <dd>セルフオーダーシステムのサービス改善</dd>
+            </div>
+            <div>
+              <dt>制作期間</dt>
+              <dd>8週間</dd>
+            </div>
+            <div>
+              <dt>制作人数</dt>
+              <dd>個人製作</dd>
+            </div>
+            <div>
+              <dt>使用ツール</dt>
+              <dd>Figma，CLIP STUDIO PAINT，Claude</dd>
+            </div>
+          </dl>
+        </section>
+        <section class="section fade-in">
+          <header class="section-heading">
+            <p class="section-label">BACKGROUND</p>
+            <h2 class="section-title">グループワーク調査</h2>
+          </header>
+          <div class="media">
+            <p class="text">
+              セルフオーダー端末を導入している店舗について、客層・混雑時間帯・利用シーンをグループで整理した。
+              <br />
+              その結果、ファミリーレストランでは高齢者の利用する機会が多いことに着目し、高齢者の利用実態やセルフオーダー端末に対する課題を調査した。
+            </p>
             <img
-              class="shot is-plain"
-              src="assets/img/picks-flow1.webp"
-              alt="慣れた導線はそのままの画面"
-              width="1000"
-              height="586"
-              style="--ratio: 336 / 194"
+              class="cover ratio-620-364"
+              src="images/picks-research.webp"
+              alt="セルフオーダー端末の写真を並べて整理したボード"
               loading="lazy"
             />
-            <p class="panel__text">
-              注文開始からメニュー選択までの操作は従来のセルフオーダー端末と同じ。使い慣れた流れを一切崩さず、体験の追加は別ページで行う
+          </div>
+          <div class="concept">
+            <p class="concept-label">CONCEPT</p>
+            <p class="concept-text">
+              独居高齢者の食事実態を調査し、高齢者が使いやすく食事体験を楽しめるセルフオーダー端末を提案する
             </p>
-          </li>
-          <li class="panel">
-            <span class="panel__number">02</span>
-            <h3 class="panel__title">店員のおすすめを手書きの言葉で</h3>
-            <p class="note">店員おすすめ</p>
+          </div>
+        </section>
+        <section class="section fade-in">
+          <header class="section-heading">
+            <p class="section-label">RESEARCH</p>
+            <h2 class="section-title">高齢者の大多数が日常的に孤食状態</h2>
+          </header>
+          <ul class="grid grid-3 grid-g24">
+            <li class="stat">
+              <p class="stat-number">81.7%</p>
+              <p>
+                65歳以上 女性
+                <br />
+                毎日ほぼ全ての食事を一人で食べている
+              </p>
+            </li>
+            <li class="stat">
+              <p class="stat-number">87.9%</p>
+              <p>
+                65歳以上 男性
+                <br />
+                毎日ほぼ全ての食事を一人で食べている
+              </p>
+            </li>
+            <li class="stat">
+              <p class="stat-number">約6割</p>
+              <p>
+                シニア層の約6割が月に1回以上利用
+                <br />
+                ファミレスは生活に密着した存在
+              </p>
+            </li>
+          </ul>
+          <ul class="source">
+            <li>出典：JAGES（日本老年学的評価研究）分析結果（2015年11月）</li>
+            <li>
+              出典：シニア層におけるファミリーレストラン利用実態調査（東京圏エリア居住の60〜79才男女）
+            </li>
+          </ul>
+        </section>
+        <section class="section fade-in">
+          <header class="section-heading">
+            <p class="section-label">INSIGHT</p>
+            <h2 class="section-title">人のぬくもりを感じられることに価値がある！</h2>
+          </header>
+          <div class="media media-reverse">
             <img
-              class="shot is-plain"
-              src="assets/img/picks-flow2.webp"
-              alt="店員のおすすめを手書きの言葉での画面"
-              width="1000"
-              height="586"
-              style="--ratio: 336 / 194"
+              class="cover ratio-620-349"
+              src="images/picks-insight.webp"
+              alt="リサーチとインサイトをまとめた図。セルフオーダーと手書きコメントを組み合わせる"
               loading="lazy"
             />
-            <p class="panel__text">
-              店長が選んだ3品に、手書きのコメントと店員のイラストを添えて表示。商品説明だけでは伝わらない温度感を届ける。いつでも元の画面に戻れる
+            <p class="text">
+              高齢者にとってファミリーレストランは、店員との会話や気遣いを通して人とのつながりを感じられる場所でもある。セルフオーダー端末の導入により、食事体験が機械的になってしまう課題がある。そこで、手書きコメントを通して店員の気配や思いを感じられるセルフオーダー体験を提案した。
             </p>
-          </li>
-          <li class="panel">
-            <span class="panel__number">03</span>
-            <h3 class="panel__title">手書きの「ありがとう」</h3>
-            <p class="note">オプション選択 → 注文確認 → 注文完了</p>
-            <img
-              class="shot is-plain"
-              src="assets/img/picks-flow3.webp"
-              alt="手書きの「ありがとう」の画面"
-              width="1000"
-              height="586"
-              style="--ratio: 336 / 194"
-              loading="lazy"
-            />
-            <p class="panel__text">
-              おすすめメニューを注文したお客様には、完了画面で手書きのお礼メッセージが表示される
-            </p>
-          </li>
-        </ol>
-      </section>
-      <section class="section fade-in">
-        <header class="section-heading">
-          <p class="section-label">PERSONA</p>
-          <h2 class="section-title">ペルソナ</h2>
-        </header>
-        <div class="persona">
-          <img
-            class="persona__face"
-            src="assets/img/picks-persona.webp"
-            alt=""
-            width="238"
-            height="238"
-            loading="lazy"
-          />
-          <div class="persona__body">
-            <h3 class="persona__name">佐藤 恵子</h3>
-            <p class="persona__role">68歳 / 元小学校教諭（退職済）/ 夫と二人暮らし</p>
-            <div class="persona__detail">
-              <div>
-                <h4>悩み</h4>
-                <p>だれかと話すことが少ない<br />ひとりでよく食事をすることが多い</p>
-              </div>
-              <div>
-                <h4>得たい価値</h4>
-                <p>だれかとおしゃべりしながらゆったりとランチを楽しみたい</p>
+          </div>
+        </section>
+        <section class="section fade-in">
+          <header class="section-heading">
+            <p class="section-label">FLOW</p>
+            <h2 class="section-title">利用の流れ</h2>
+          </header>
+          <ol class="grid grid-3 grid-g24">
+            <li class="panel">
+              <span class="panel-number">01</span>
+              <h3 class="panel-title">慣れた導線はそのまま</h3>
+              <p class="note">注文開始 → メニュー選択</p>
+              <img
+                class="shot is-plain ratio-336-194"
+                src="images/picks-flow1.webp"
+                alt="慣れた導線はそのままの画面"
+                loading="lazy"
+              />
+              <p class="panel-text">
+                注文開始からメニュー選択までの操作は従来のセルフオーダー端末と同じ。使い慣れた流れを一切崩さず、体験の追加は別ページで行う
+              </p>
+            </li>
+            <li class="panel">
+              <span class="panel-number">02</span>
+              <h3 class="panel-title">店員のおすすめを手書きの言葉で</h3>
+              <p class="note">店員おすすめ</p>
+              <img
+                class="shot is-plain ratio-336-194"
+                src="images/picks-flow2.webp"
+                alt="店員のおすすめを手書きの言葉での画面"
+                loading="lazy"
+              />
+              <p class="panel-text">
+                店長が選んだ3品に、手書きのコメントと店員のイラストを添えて表示。商品説明だけでは伝わらない温度感を届ける。いつでも元の画面に戻れる
+              </p>
+            </li>
+            <li class="panel">
+              <span class="panel-number">03</span>
+              <h3 class="panel-title">手書きの「ありがとう」</h3>
+              <p class="note">オプション選択 → 注文確認 → 注文完了</p>
+              <img
+                class="shot is-plain ratio-336-194"
+                src="images/picks-flow3.webp"
+                alt="手書きの「ありがとう」の画面"
+                loading="lazy"
+              />
+              <p class="panel-text">
+                おすすめメニューを注文したお客様には、完了画面で手書きのお礼メッセージが表示される
+              </p>
+            </li>
+          </ol>
+        </section>
+        <section class="section fade-in">
+          <header class="section-heading">
+            <p class="section-label">PERSONA</p>
+            <h2 class="section-title">ペルソナ</h2>
+          </header>
+          <div class="persona">
+            <img class="persona-face" src="images/picks-persona.webp" alt="" loading="lazy" />
+            <div class="persona-body">
+              <h3 class="persona-name">佐藤 恵子</h3>
+              <p class="persona-role">68歳 / 元小学校教諭（退職済）/ 夫と二人暮らし</p>
+              <div class="persona-detail">
+                <div>
+                  <h4>悩み</h4>
+                  <p>
+                    だれかと話すことが少ない
+                    <br />
+                    ひとりでよく食事をすることが多い
+                  </p>
+                </div>
+                <div>
+                  <h4>得たい価値</h4>
+                  <p>だれかとおしゃべりしながらゆったりとランチを楽しみたい</p>
+                </div>
               </div>
             </div>
           </div>
-        </div>
-        <div class="cjm">
-          <h3 class="cjm__title">To be CJM</h3>
-          <ol class="cjm__steps">
-            <li><strong>お店に入店する</strong>店員さんが席まで案内してくれる</li>
-            <li><strong>料理を注文する</strong>端末内の手書きコメントで店員さんのおすすめが知れる</li>
-            <li><strong>レジで会計をする</strong>有人レジで支払いをする</li>
-          </ol>
-        </div>
-      </section>
-      <nav class="pager" aria-label="ほかの作品">
-        <a class="pager__prev" href="chekit.html"
-          >← <span class="pager__name">チェキット</span><span class="pager__short">前の作品</span></a
-        ><a class="pager__list" href="index.html#works">作品一覧へ</a
-        ><a class="pager__next" href="wine.html"
-          ><span class="pager__name">ワインのおとも</span><span class="pager__short">次の作品</span> →</a
-        >
-      </nav>
-    </main>
+          <div class="cjm">
+            <h3 class="cjm-title">To be CJM</h3>
+            <ol class="cjm-steps">
+              <li>
+                <strong>お店に入店する</strong>
+                店員さんが席まで案内してくれる
+              </li>
+              <li>
+                <strong>料理を注文する</strong>
+                端末内の手書きコメントで店員さんのおすすめが知れる
+              </li>
+              <li>
+                <strong>レジで会計をする</strong>
+                有人レジで支払いをする
+              </li>
+            </ol>
+          </div>
+        </section>
+        <nav class="pager" aria-label="ほかの作品">
+          <a class="pager-prev" href="chekit.html">
+            ←
+            <span class="pager-name">チェキット</span>
+            <span class="pager-short">前の作品</span>
+          </a>
+          <a class="pager-list" href="index.html#works">作品一覧へ</a>
+          <a class="pager-next" href="wine.html">
+            <span class="pager-name">ワインのおとも</span>
+            <span class="pager-short">次の作品</span>
+            →
+          </a>
+        </nav>
+      </main>
 
-    <footer class="site-footer">
-      <div class="site-footer__inner">
-        <ul class="footer-links">
-          <li>
-            <a href="https://note.com/adap_tar" target="_blank" rel="noopener"
-              ><svg viewBox="0 0 18 18" aria-hidden="true">
-                <path
-                  d="M0 .113c3.467 0 8.215-.177 11.624-.088 4.574.117 6.292 2.11 6.35 7.03.058 2.783 0 10.752 0 10.752h-4.948c0-6.972.03-8.123 0-10.32-.059-1.933-.61-2.855-2.096-3.03-1.573-.177-5.981-.03-5.981-.03v13.38H0V.113Z"
-                /></svg
-              >note</a
-            >
-          </li>
-          <li>
-            <a href="https://x.com/adap_tar" target="_blank" rel="noopener"
-              ><svg viewBox="0 0 18 18" aria-hidden="true">
-                <path
-                  d="M10.482 7.621 17.04 0h-1.555L9.792 6.618 5.245 0H0l6.876 10.007L0 18h1.554l6.012-6.989L12.368 18h5.245L10.482 7.621ZM8.354 10.096l-.696-.997L2.114 1.17H4.5l4.474 6.399.696.997 5.816 8.317H13.1l-4.746-6.787Z"
-                /></svg
-              >X</a
-            >
-          </li>
-          <li>
-            <a href="https://www.pixiv.net/users/73699160" target="_blank" rel="noopener"
-              ><svg viewBox="0 0 18 18" aria-hidden="true">
-                <path
-                  fill-rule="evenodd"
-                  d="M3.705 0A3.72 3.72 0 0 0 0 3.705v10.59A3.72 3.72 0 0 0 3.705 18h10.59A3.72 3.72 0 0 0 18 14.295V3.705A3.72 3.72 0 0 0 14.295 0H3.705Zm1.337 4.099h.678a.27.27 0 0 1 .233.127l.564.878a4.63 4.63 0 1 1 .462 7.574v1.512a.277.277 0 0 1-.278.275H5.043a.277.277 0 0 1-.277-.275V4.375a.277.277 0 0 1 .276-.276Zm4.354 2.212a2.415 2.415 0 1 0-.002 4.832 2.415 2.415 0 0 0 .002-4.832Z"
-                /></svg
-              >pixiv</a
-            >
-          </li>
-          <li>
-            <a href="https://github.com/AdapteR8822" target="_blank" rel="noopener"
-              ><svg viewBox="0 0 18 18" aria-hidden="true">
-                <path
-                  d="M9 0a9 9 0 0 0-2.846 17.539c.45.085.615-.194.615-.433 0-.214-.008-.78-.012-1.53-2.503.543-3.031-1.208-3.031-1.208-.41-1.038-1.001-1.316-1.001-1.316-.815-.558.063-.546.063-.546.903.063 1.378.927 1.378.927.803 1.376 2.107.978 2.622.748.08-.582.312-.979.57-1.204-2-.225-4.1-.999-4.1-4.447 0-.983.349-1.785.926-2.415-.101-.228-.405-1.143.079-2.382 0 0 .754-.242 2.475.922a8.64 8.64 0 0 1 4.5 0c1.71-1.164 2.464-.922 2.464-.922.484 1.24.18 2.154.09 2.382.573.63.922 1.432.922 2.415 0 3.457-2.104 4.219-4.106 4.44.315.27.607.822.607 1.665 0 1.204-.011 2.172-.011 2.464 0 .236.158.518.619.428A9 9 0 0 0 9 0Z"
-                /></svg
-              >GitHub</a
-            >
-          </li>
-          <li>
-            <a href="https://unityroom.com/users/adapter" target="_blank" rel="noopener"
-              ><span class="letter-icon" aria-hidden="true">U</span>unityroom</a
-            >
-          </li>
-        </ul>
-        <div class="site-footer__bottom">
-          <p class="copyright">© 2026 あだぷたー</p>
-          <a href="#top">ページの先頭へ ↑</a>
+      <!-- フッター情報 -->
+      <footer class="footer">
+        <div class="footer-inner">
+          <ul class="footer-links">
+            <li>
+              <a href="https://note.com/adap_tar" target="_blank" rel="noopener">
+                <svg viewBox="0 0 18 18" aria-hidden="true">
+                  <path
+                    d="M0 .113c3.467 0 8.215-.177 11.624-.088 4.574.117 6.292 2.11 6.35 7.03.058 2.783 0 10.752 0 10.752h-4.948c0-6.972.03-8.123 0-10.32-.059-1.933-.61-2.855-2.096-3.03-1.573-.177-5.981-.03-5.981-.03v13.38H0V.113Z"
+                  />
+                </svg>
+                note
+              </a>
+            </li>
+            <li>
+              <a href="https://x.com/adap_tar" target="_blank" rel="noopener">
+                <svg viewBox="0 0 18 18" aria-hidden="true">
+                  <path
+                    d="M10.482 7.621 17.04 0h-1.555L9.792 6.618 5.245 0H0l6.876 10.007L0 18h1.554l6.012-6.989L12.368 18h5.245L10.482 7.621ZM8.354 10.096l-.696-.997L2.114 1.17H4.5l4.474 6.399.696.997 5.816 8.317H13.1l-4.746-6.787Z"
+                  />
+                </svg>
+                X
+              </a>
+            </li>
+            <li>
+              <a href="https://www.pixiv.net/users/73699160" target="_blank" rel="noopener">
+                <svg viewBox="0 0 18 18" aria-hidden="true">
+                  <path
+                    fill-rule="evenodd"
+                    d="M3.705 0A3.72 3.72 0 0 0 0 3.705v10.59A3.72 3.72 0 0 0 3.705 18h10.59A3.72 3.72 0 0 0 18 14.295V3.705A3.72 3.72 0 0 0 14.295 0H3.705Zm1.337 4.099h.678a.27.27 0 0 1 .233.127l.564.878a4.63 4.63 0 1 1 .462 7.574v1.512a.277.277 0 0 1-.278.275H5.043a.277.277 0 0 1-.277-.275V4.375a.277.277 0 0 1 .276-.276Zm4.354 2.212a2.415 2.415 0 1 0-.002 4.832 2.415 2.415 0 0 0 .002-4.832Z"
+                  />
+                </svg>
+                pixiv
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/AdapteR8822" target="_blank" rel="noopener">
+                <svg viewBox="0 0 18 18" aria-hidden="true">
+                  <path
+                    d="M9 0a9 9 0 0 0-2.846 17.539c.45.085.615-.194.615-.433 0-.214-.008-.78-.012-1.53-2.503.543-3.031-1.208-3.031-1.208-.41-1.038-1.001-1.316-1.001-1.316-.815-.558.063-.546.063-.546.903.063 1.378.927 1.378.927.803 1.376 2.107.978 2.622.748.08-.582.312-.979.57-1.204-2-.225-4.1-.999-4.1-4.447 0-.983.349-1.785.926-2.415-.101-.228-.405-1.143.079-2.382 0 0 .754-.242 2.475.922a8.64 8.64 0 0 1 4.5 0c1.71-1.164 2.464-.922 2.464-.922.484 1.24.18 2.154.09 2.382.573.63.922 1.432.922 2.415 0 3.457-2.104 4.219-4.106 4.44.315.27.607.822.607 1.665 0 1.204-.011 2.172-.011 2.464 0 .236.158.518.619.428A9 9 0 0 0 9 0Z"
+                  />
+                </svg>
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a href="https://unityroom.com/users/adapter" target="_blank" rel="noopener">
+                <span class="letter-icon" aria-hidden="true">U</span>
+                unityroom
+              </a>
+            </li>
+          </ul>
+          <div class="footer-bottom">
+            <p class="copyright">&copy; 2026 あだぷたー</p>
+            <a href="#top">ページの先頭へ ↑</a>
+          </div>
         </div>
-      </div>
-    </footer>
+      </footer>
+    </div>
+    <script src="js/main.js"></script>
   </body>
 </html>
