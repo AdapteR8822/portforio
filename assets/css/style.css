@@ -20,6 +20,8 @@
   --step-bg: var(--accent);
   --step-text: #ffffff;
   --bar: var(--accent);
+  --nav-active: #c8193e;
+  --header-height: 83px;
   --font-ja: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
   --font-en: "Outfit", "Noto Sans JP", sans-serif;
 }
@@ -72,6 +74,7 @@
   --tag-bg: #11112a;
   --tag-text: #b6cdff;
   --shot-bg: #0a0a18;
+  --nav-active: #ff6b81;
 }
 
 /* ---------- 2. 基本 ---------- */
@@ -135,14 +138,14 @@ button:focus-visible {
 }
 
 section[id] {
-  scroll-margin-top: 24px;
+  scroll-margin-top: calc(var(--header-height) + 24px);
 }
 
 .skip-link {
   position: absolute;
   left: 16px;
   top: -80px;
-  z-index: 10;
+  z-index: 30;
   padding: 10px 20px;
   background: var(--surface);
   color: var(--text);
@@ -154,6 +157,10 @@ section[id] {
 
 /* ---------- 3. 共通部品 ---------- */
 .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--bg);
   border-bottom: 1px solid var(--line);
 }
 
@@ -185,13 +192,27 @@ section[id] {
   line-height: 1.26;
 }
 
-.site-nav a,
+.site-nav a {
+  display: block;
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+  transition:
+    color 0.2s,
+    border-color 0.2s;
+}
+
+.site-nav a:hover,
+.site-nav a:active,
+.site-nav a[aria-current] {
+  border-bottom-color: var(--nav-active);
+  color: var(--nav-active);
+}
+
 .pager a,
 .text-link {
   transition: opacity 0.2s;
 }
 
-.site-nav a:hover,
 .pager a:hover,
 .site-footer a:hover {
   opacity: 0.65;
@@ -1303,11 +1324,16 @@ a.thumb:hover img {
 
 /* ---------- 8. スマホ ---------- */
 @media (max-width: 767px) {
+  :root {
+    --header-height: 76px;
+  }
+
   .site-header__inner {
     flex-direction: column;
     align-items: flex-start;
+    gap: 4px;
     min-height: 0;
-    padding: 20px;
+    padding: 12px 20px 8px;
   }
 
   .site-logo {

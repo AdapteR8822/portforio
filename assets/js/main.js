@@ -22,6 +22,50 @@ if ("IntersectionObserver" in window && !reduceMotion) {
   fadeTargets.forEach((target) => target.classList.add("is-visible"));
 }
 
+/* ---------- 表示中の欄をヘッダーに示す（トップページ） ---------- */
+const navLinks = [...document.querySelectorAll('.site-nav a[href^="#"]')];
+
+if (navLinks.length) {
+  const header = document.querySelector(".site-header");
+  const sections = navLinks.map((link) => document.querySelector(link.hash));
+  let clicked = false;
+  let clickTimer = null;
+
+  const select = (index) => {
+    navLinks.forEach((link, i) => {
+      if (i === index) link.setAttribute("aria-current", "true");
+      else link.removeAttribute("aria-current");
+    });
+  };
+
+  const update = () => {
+    // 画面の上から3分の1を過ぎた、いちばん下の欄を選択中にする
+    const line = header.offsetHeight + window.innerHeight / 3;
+    const atBottom = window.scrollY + window.innerHeight >= document.body.scrollHeight - 2;
+    const index = sections.findLastIndex((section) => section.getBoundingClientRect().top <= line);
+    select(atBottom ? sections.length - 1 : index);
+  };
+
+  // メニューを押したときの移動が終わるまでは、押した項目を選択中のままにする
+  const waitForScrollEnd = () => {
+    clearTimeout(clickTimer);
+    clickTimer = setTimeout(() => (clicked = false), 200);
+  };
+
+  navLinks.forEach((link, i) => {
+    link.addEventListener("click", () => {
+      clicked = true;
+      select(i);
+      waitForScrollEnd();
+    });
+  });
+
+  window.addEventListener("scroll", () => (clicked ? waitForScrollEnd() : update()), {
+    passive: true,
+  });
+  update();
+}
+
 /* ---------- トップのスライドショー ---------- */
 const slideshow = document.querySelector(".slideshow");
 
