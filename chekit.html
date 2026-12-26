@@ -15,17 +15,16 @@
       content="チケットで飲み会にチェックイン！飲み会の幹事と参加者のやりとりを楽しくするアプリのUIデザイン。"
     />
     <meta property="og:url" content="https://adapter8822.github.io/portforio/chekit.html" />
-    <meta property="og:image" content="https://adapter8822.github.io/portforio/assets/img/ogp.jpg" />
+    <meta property="og:image" content="https://adapter8822.github.io/portforio/images/ogp.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="assets/img/favicon.png" />
+    <link rel="icon" href="images/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Outfit:wght@500;600;700&display=swap"
     />
-    <link rel="stylesheet" href="assets/css/style.css" />
-    <script src="assets/js/main.js" defer></script>
+    <link rel="stylesheet" href="css/style.css" />
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-84LYPJ6MP8"></script>
     <script>
@@ -38,409 +37,378 @@
     </script>
   </head>
   <body class="theme-chekit">
-    <a class="skip-link" href="#main">本文へ移動</a>
-    <header class="site-header">
-      <div class="site-header__inner">
-        <a class="site-logo" href="index.html">adapter Portfolio</a>
-        <nav class="site-nav" aria-label="メインメニュー">
-          <ul>
-            <li><a href="index.html#news">News</a></li>
-            <li><a href="index.html#works" aria-current="true">UI / UX</a></li>
-            <li><a href="index.html#games">Games</a></li>
-            <li><a href="index.html#mv">MV</a></li>
-            <li><a href="index.html#other">Other</a></li>
-            <li><a href="index.html#profile">Profile</a></li>
+    <div class="wrapper">
+      <a class="skip-link" href="#main">本文へ移動</a>
+      <!-- ヘッダー情報 -->
+      <header class="header">
+        <div class="header-inner">
+          <p class="logo"><a href="index.html">adapter Portfolio</a></p>
+          <nav class="nav" aria-label="メインメニュー">
+            <ul>
+              <li><a href="index.html#news">News</a></li>
+              <li><a href="index.html#works" aria-current="true">UI / UX</a></li>
+              <li><a href="index.html#games">Games</a></li>
+              <li><a href="index.html#mv">MV</a></li>
+              <li><a href="index.html#other">Other</a></li>
+              <li><a href="index.html#profile">Profile</a></li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+
+      <!-- メイン情報 -->
+      <main class="main main-work" id="main">
+        <section class="work-hero work-hero-project">
+          <ul class="tags">
+            <li class="tag">UIデザイン</li>
+            <li class="tag">アプリケーションUI</li>
           </ul>
+          <h1>チェキット</h1>
+          <p class="work-hero-catch">チケットで飲み会にチェックイン！</p>
+          <img
+            class="work-hero-image"
+            src="images/chekit.webp"
+            alt="チェキットのメイン画像"
+            fetchpriority="high"
+          />
+        </section>
+        <section class="work-info fade-in" aria-label="作品の情報">
+          <dl class="work-info-table work-info-table-wide">
+            <div>
+              <dt>制作種別</dt>
+              <dd>インターン課題</dd>
+            </div>
+            <div>
+              <dt>制作期間</dt>
+              <dd>2日間</dd>
+            </div>
+            <div>
+              <dt>制作人数</dt>
+              <dd>チーム制作</dd>
+            </div>
+            <div>
+              <dt>担当役割</dt>
+              <dd>発表資料作成、アイデア出し、仮モックアップ製作、発表等</dd>
+            </div>
+            <div>
+              <dt>使用ツール</dt>
+              <dd>figma, Illustrator, Chat GPT, Claude, Gemini, Figma make</dd>
+            </div>
+          </dl>
+        </section>
+        <section class="section fade-in">
+          <header class="section-heading">
+            <p class="section-label">WHAT</p>
+            <h2 class="section-title">どんなサービス？</h2>
+          </header>
+          <div class="media media-half">
+            <div>
+              <p class="media-lead">
+                飲み会の幹事と参加者のやりとりを、
+                <br />
+                もっとスムーズに、もっと楽しく。
+              </p>
+              <p class="text">ネット銀行のBaaS事業の一環として展開する、学生限定アプリ</p>
+            </div>
+            <img
+              class="cover ratio-560-384"
+              src="images/chekit-overview.webp"
+              alt="チェキットのスマホ画面"
+              loading="lazy"
+            />
+          </div>
+        </section>
+        <section class="section fade-in">
+          <header class="section-heading">
+            <p class="section-label">UNDERSTANDING</p>
+            <h2 class="section-title">現状理解</h2>
+          </header>
+          <p class="lead">大学生向けの口座に必要なサービスを考える</p>
+          <h3 class="sub-title">大学生の「サークルの飲み会」から考える</h3>
+          <ol class="grid grid-4">
+            <li class="panel">
+              <span class="panel-number">01</span>
+              <p class="panel-title">新しいコミュニティ</p>
+            </li>
+            <li class="panel">
+              <span class="panel-number">02</span>
+              <p class="panel-title">ご飯・飲み会に行く</p>
+            </li>
+            <li class="panel">
+              <span class="panel-number">03</span>
+              <p class="panel-title">食べてたくさん話す</p>
+            </li>
+            <li class="panel">
+              <span class="panel-number">04</span>
+              <p class="panel-title">お金を集める</p>
+            </li>
+          </ol>
+        </section>
+        <section class="section fade-in">
+          <header class="section-heading">
+            <p class="section-label">REFRAME</p>
+            <h2 class="section-title">テーマの再解釈</h2>
+          </header>
+          <h3 class="sub-title">集金の課題</h3>
+          <ol class="grid grid-3">
+            <li class="panel">
+              <span class="panel-number">01</span>
+              <p class="panel-label">作業</p>
+              <p class="panel-title">集金・確認・催促が面倒になる</p>
+            </li>
+            <li class="panel">
+              <span class="panel-number">02</span>
+              <p class="panel-label">体験</p>
+              <p class="panel-title">楽しみたいけど、幹事が「集金係」に</p>
+            </li>
+            <li class="panel">
+              <span class="panel-number">03</span>
+              <p class="panel-label">関係</p>
+              <p class="panel-title">お金のやり取りがネガティブなコミュニケーションを生む</p>
+            </li>
+          </ol>
+          <div class="concept">
+            <p class="concept-label">再解釈</p>
+            <p class="concept-text">サークルの集金「も」大学生の楽しいコミュニケーションに変える</p>
+          </div>
+        </section>
+        <section class="section fade-in">
+          <header class="section-heading">
+            <p class="section-label">PERSONA</p>
+            <h2 class="section-title">ペルソナ</h2>
+          </header>
+          <p class="lead">
+            幹事も一人の参加者として楽しめて、お金のやり取りが、楽しい体験の一部になる
+          </p>
+          <div class="grid grid-2">
+            <div class="panel panel-person">
+              <span class="tag">メインペルソナ</span>
+              <h3 class="panel-title panel-title-large">笹野 萌香（さの もえか）</h3>
+              <p class="panel-role">幹事を任された大学生</p>
+              <p class="panel-quote">
+                「また催促しないと……」「別に怒りたいわけじゃない」「飲み会を楽しみたかったけど……」
+              </p>
+              <p class="panel-label">担当</p>
+              <p class="panel-text">参加者募集・店の予約・出欠確認・集金</p>
+              <p class="panel-label">得たい価値</p>
+              <p class="panel-text">飲み会で最初から最後まで楽しい体験をしたい！</p>
+            </div>
+            <div class="panel panel-person">
+              <span class="tag">サブペルソナ</span>
+              <h3 class="panel-title panel-title-large">早川 晴翔（はやかわ はると）</h3>
+              <p class="panel-role">支払いを忘れる大学生</p>
+              <p class="panel-quote">
+                「払いたくないわけではない」「今盛り上がってるところじゃ～ん」「払い方当日になるまでわかんないな…」
+              </p>
+            </div>
+          </div>
+        </section>
+        <section class="section fade-in">
+          <header class="section-heading">
+            <p class="section-label">SERVICE</p>
+            <h2 class="section-title">チケットで飲み会にチェックイン！</h2>
+          </header>
+          <div class="screens">
+            <img src="images/chekit-s1.webp" alt="チケット一覧の画面" loading="lazy" />
+            <img src="images/chekit-s2.webp" alt="参加が決まったチケットの画面" loading="lazy" />
+            <img src="images/chekit-s3.webp" alt="チケットの詳細画面" loading="lazy" />
+            <img src="images/chekit-s4.webp" alt="チケット購入の画面" loading="lazy" />
+            <img src="images/chekit-s5.webp" alt="写真を撮る画面" loading="lazy" />
+            <img src="images/chekit-s6.webp" alt="アルバムの画面" loading="lazy" />
+          </div>
+          <ol class="grid grid-3">
+            <li class="panel">
+              <span class="panel-number">01</span>
+              <h3 class="panel-title">招待がチケットで届く</h3>
+              <img
+                class="shot ratio-338-380"
+                src="images/chekit-s2.webp"
+                alt="招待がチケットで届くの画面"
+                loading="lazy"
+              />
+              <p class="panel-text">
+                飲み会がお店の写真つきのチケットで並び、参加決定のハンコで、参加状況がひと目で分かる。
+              </p>
+            </li>
+            <li class="panel">
+              <span class="panel-number">02</span>
+              <h3 class="panel-title">購入で参加が確定</h3>
+              <img
+                class="shot ratio-338-380"
+                src="images/chekit-s4.webp"
+                alt="購入で参加が確定の画面"
+                loading="lazy"
+              />
+              <p class="panel-text">
+                日時・場所・金額を確認して購入すると、出欠の返事と支払いが同時に完了。送金も催促も要らず、返金ルールも事前に確認できる。
+              </p>
+            </li>
+            <li class="panel">
+              <span class="panel-number">03</span>
+              <h3 class="panel-title">当日は1人1枚撮影</h3>
+              <img
+                class="shot ratio-338-380"
+                src="images/chekit-s7.webp"
+                alt="当日は1人1枚撮影の画面"
+                loading="lazy"
+              />
+              <p class="panel-text">
+                チケットを購入すると、撮影機能が自動で付与される。当日は1人1枚だけ撮影でき、その一枚が思い出になる。
+              </p>
+            </li>
+            <li class="panel">
+              <span class="panel-number">04</span>
+              <h3 class="panel-title">上にスワイプで投稿</h3>
+              <img
+                class="shot ratio-338-380"
+                src="images/chekit-s8.webp"
+                alt="上にスワイプで投稿の画面"
+                loading="lazy"
+              />
+              <p class="panel-text">
+                撮った写真を上にスワイプすると、アルバムへ投稿できる。全員分の写真が、1つのアルバムにそろう。
+              </p>
+            </li>
+            <li class="panel">
+              <span class="panel-number">05</span>
+              <h3 class="panel-title">みんなの思い出が残る</h3>
+              <img
+                class="shot ratio-338-380"
+                src="images/chekit-s6.webp"
+                alt="みんなの思い出が残るの画面"
+                loading="lazy"
+              />
+              <p class="panel-text">
+                投稿された写真は、イベントごとのアルバムにまとまり、参加者全員が見返せる。集金のためのチケットが、思い出に変わる。アプリを開く理由が増える。
+              </p>
+            </li>
+          </ol>
+        </section>
+        <section class="section fade-in">
+          <header class="section-heading">
+            <p class="section-label">VALUE</p>
+            <h2 class="section-title">提供価値と今後の展望</h2>
+          </header>
+          <h3 class="sub-title">01 提供価値</h3>
+          <div class="grid grid-3">
+            <div class="panel">
+              <p class="panel-label">幹事</p>
+              <h4 class="panel-title">集金の負担を減らし、楽しめる</h4>
+              <p class="panel-text">
+                催促の気まずさを抑え、自分も参加者に。集金は自分のお金と分け、イベント別に管理。
+              </p>
+            </div>
+            <div class="panel">
+              <p class="panel-label">参加者</p>
+              <h4 class="panel-title">支払いをスムーズに、思い出も残る</h4>
+              <p class="panel-text">
+                購入で完了し、気まずさ・払い忘れを解消。支出が事前にわかり、残高管理にも反映。写真・アルバムで、思い出がアプリに残る。
+              </p>
+            </div>
+            <div class="panel">
+              <p class="panel-label">ネット銀行</p>
+              <h4 class="panel-title">大学生との接点と利用機会が増える</h4>
+              <p class="panel-text">
+                飲み会・新歓から「大学生の口座」へ。写真・アルバムが、残高確認以外にもアプリを開く理由になる。
+              </p>
+            </div>
+          </div>
+          <h3 class="sub-title">02 今後の展望</h3>
+          <ol class="grid grid-3">
+            <li class="panel">
+              <span class="panel-number">01</span>
+              <p class="panel-label">入口</p>
+              <p class="panel-title">サービスで大学生と出会う</p>
+            </li>
+            <li class="panel">
+              <span class="panel-number">02</span>
+              <p class="panel-label">第一展望</p>
+              <p class="panel-title">「飲み会」から「大学生活のお金」へ</p>
+            </li>
+            <li class="panel">
+              <span class="panel-number">03</span>
+              <p class="panel-label">第二展望</p>
+              <p class="panel-title">気軽に相談できる関係へ</p>
+            </li>
+          </ol>
+          <div class="concept">
+            <p class="concept-text">学生の時から、自分の生活とお金を一緒に考えてきた銀行</p>
+          </div>
+        </section>
+        <nav class="pager" aria-label="ほかの作品">
+          <a class="pager-prev" href="wine.html">
+            ←
+            <span class="pager-name">ワインのおとも</span>
+            <span class="pager-short">前の作品</span>
+          </a>
+          <a class="pager-list" href="index.html#works">作品一覧へ</a>
+          <a class="pager-next" href="picks.html">
+            <span class="pager-name">Picks</span>
+            <span class="pager-short">次の作品</span>
+            →
+          </a>
         </nav>
-      </div>
-    </header>
+      </main>
 
-    <main class="main main--work" id="main">
-      <section class="work-hero work-hero--project">
-        <ul class="tags">
-          <li class="tag">UIデザイン</li>
-          <li class="tag">アプリケーションUI</li>
-        </ul>
-        <h1>チェキット</h1>
-        <p class="work-hero__catch">チケットで飲み会にチェックイン！</p>
-        <img
-          class="work-hero__image"
-          src="assets/img/chekit.webp"
-          alt="チェキットのメイン画像"
-          width="1920"
-          height="1080"
-          fetchpriority="high"
-        />
-      </section>
-      <section class="work-info fade-in" aria-label="作品の情報">
-        <dl class="work-info__table work-info__table--wide">
-          <div>
-            <dt>制作種別</dt>
-            <dd>インターン課題</dd>
-          </div>
-          <div>
-            <dt>制作期間</dt>
-            <dd>2日間</dd>
-          </div>
-          <div>
-            <dt>制作人数</dt>
-            <dd>チーム制作</dd>
-          </div>
-          <div>
-            <dt>担当役割</dt>
-            <dd>発表資料作成、アイデア出し、仮モックアップ製作、発表等</dd>
-          </div>
-          <div>
-            <dt>使用ツール</dt>
-            <dd>figma, Illustrator, Chat GPT, Claude, Gemini, Figma make</dd>
-          </div>
-        </dl>
-      </section>
-      <section class="section fade-in">
-        <header class="section-heading">
-          <p class="section-label">WHAT</p>
-          <h2 class="section-title">どんなサービス？</h2>
-        </header>
-        <div class="media media--half">
-          <div>
-            <p class="media__lead">
-              飲み会の幹事と参加者のやりとりを、<br />もっとスムーズに、もっと楽しく。
-            </p>
-            <p class="text">ネット銀行のBaaS事業の一環として展開する、学生限定アプリ</p>
-          </div>
-          <img
-            class="cover"
-            src="assets/img/chekit-overview.webp"
-            alt="チェキットのスマホ画面"
-            width="885"
-            height="601"
-            style="--ratio: 560 / 384"
-            loading="lazy"
-          />
-        </div>
-      </section>
-      <section class="section fade-in">
-        <header class="section-heading">
-          <p class="section-label">UNDERSTANDING</p>
-          <h2 class="section-title">現状理解</h2>
-        </header>
-        <p class="lead">大学生向けの口座に必要なサービスを考える</p>
-        <h3 class="sub-title">大学生の「サークルの飲み会」から考える</h3>
-        <ol class="grid grid--4">
-          <li class="panel">
-            <span class="panel__number">01</span>
-            <p class="panel__title">新しいコミュニティ</p>
-          </li>
-          <li class="panel">
-            <span class="panel__number">02</span>
-            <p class="panel__title">ご飯・飲み会に行く</p>
-          </li>
-          <li class="panel">
-            <span class="panel__number">03</span>
-            <p class="panel__title">食べてたくさん話す</p>
-          </li>
-          <li class="panel">
-            <span class="panel__number">04</span>
-            <p class="panel__title">お金を集める</p>
-          </li>
-        </ol>
-      </section>
-      <section class="section fade-in">
-        <header class="section-heading">
-          <p class="section-label">REFRAME</p>
-          <h2 class="section-title">テーマの再解釈</h2>
-        </header>
-        <h3 class="sub-title">集金の課題</h3>
-        <ol class="grid grid--3">
-          <li class="panel">
-            <span class="panel__number">01</span>
-            <p class="panel__label">作業</p>
-            <p class="panel__title">集金・確認・催促が面倒になる</p>
-          </li>
-          <li class="panel">
-            <span class="panel__number">02</span>
-            <p class="panel__label">体験</p>
-            <p class="panel__title">楽しみたいけど、幹事が「集金係」に</p>
-          </li>
-          <li class="panel">
-            <span class="panel__number">03</span>
-            <p class="panel__label">関係</p>
-            <p class="panel__title">お金のやり取りがネガティブなコミュニケーションを生む</p>
-          </li>
-        </ol>
-        <div class="concept">
-          <p class="concept__label">再解釈</p>
-          <p class="concept__text">サークルの集金「も」大学生の楽しいコミュニケーションに変える</p>
-        </div>
-      </section>
-      <section class="section fade-in">
-        <header class="section-heading">
-          <p class="section-label">PERSONA</p>
-          <h2 class="section-title">ペルソナ</h2>
-        </header>
-        <p class="lead">幹事も一人の参加者として楽しめて、お金のやり取りが、楽しい体験の一部になる</p>
-        <div class="grid grid--2">
-          <div class="panel panel--person">
-            <span class="tag">メインペルソナ</span>
-            <h3 class="panel__title panel__title--large">笹野 萌香（さの もえか）</h3>
-            <p class="panel__role">幹事を任された大学生</p>
-            <p class="panel__quote">
-              「また催促しないと……」「別に怒りたいわけじゃない」「飲み会を楽しみたかったけど……」
-            </p>
-            <p class="panel__label">担当</p>
-            <p class="panel__text">参加者募集・店の予約・出欠確認・集金</p>
-            <p class="panel__label">得たい価値</p>
-            <p class="panel__text">飲み会で最初から最後まで楽しい体験をしたい！</p>
-          </div>
-          <div class="panel panel--person">
-            <span class="tag">サブペルソナ</span>
-            <h3 class="panel__title panel__title--large">早川 晴翔（はやかわ はると）</h3>
-            <p class="panel__role">支払いを忘れる大学生</p>
-            <p class="panel__quote">
-              「払いたくないわけではない」「今盛り上がってるところじゃ～ん」「払い方当日になるまでわかんないな…」
-            </p>
+      <!-- フッター情報 -->
+      <footer class="footer">
+        <div class="footer-inner">
+          <ul class="footer-links">
+            <li>
+              <a href="https://note.com/adap_tar" target="_blank" rel="noopener">
+                <svg viewBox="0 0 18 18" aria-hidden="true">
+                  <path
+                    d="M0 .113c3.467 0 8.215-.177 11.624-.088 4.574.117 6.292 2.11 6.35 7.03.058 2.783 0 10.752 0 10.752h-4.948c0-6.972.03-8.123 0-10.32-.059-1.933-.61-2.855-2.096-3.03-1.573-.177-5.981-.03-5.981-.03v13.38H0V.113Z"
+                  />
+                </svg>
+                note
+              </a>
+            </li>
+            <li>
+              <a href="https://x.com/adap_tar" target="_blank" rel="noopener">
+                <svg viewBox="0 0 18 18" aria-hidden="true">
+                  <path
+                    d="M10.482 7.621 17.04 0h-1.555L9.792 6.618 5.245 0H0l6.876 10.007L0 18h1.554l6.012-6.989L12.368 18h5.245L10.482 7.621ZM8.354 10.096l-.696-.997L2.114 1.17H4.5l4.474 6.399.696.997 5.816 8.317H13.1l-4.746-6.787Z"
+                  />
+                </svg>
+                X
+              </a>
+            </li>
+            <li>
+              <a href="https://www.pixiv.net/users/73699160" target="_blank" rel="noopener">
+                <svg viewBox="0 0 18 18" aria-hidden="true">
+                  <path
+                    fill-rule="evenodd"
+                    d="M3.705 0A3.72 3.72 0 0 0 0 3.705v10.59A3.72 3.72 0 0 0 3.705 18h10.59A3.72 3.72 0 0 0 18 14.295V3.705A3.72 3.72 0 0 0 14.295 0H3.705Zm1.337 4.099h.678a.27.27 0 0 1 .233.127l.564.878a4.63 4.63 0 1 1 .462 7.574v1.512a.277.277 0 0 1-.278.275H5.043a.277.277 0 0 1-.277-.275V4.375a.277.277 0 0 1 .276-.276Zm4.354 2.212a2.415 2.415 0 1 0-.002 4.832 2.415 2.415 0 0 0 .002-4.832Z"
+                  />
+                </svg>
+                pixiv
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/AdapteR8822" target="_blank" rel="noopener">
+                <svg viewBox="0 0 18 18" aria-hidden="true">
+                  <path
+                    d="M9 0a9 9 0 0 0-2.846 17.539c.45.085.615-.194.615-.433 0-.214-.008-.78-.012-1.53-2.503.543-3.031-1.208-3.031-1.208-.41-1.038-1.001-1.316-1.001-1.316-.815-.558.063-.546.063-.546.903.063 1.378.927 1.378.927.803 1.376 2.107.978 2.622.748.08-.582.312-.979.57-1.204-2-.225-4.1-.999-4.1-4.447 0-.983.349-1.785.926-2.415-.101-.228-.405-1.143.079-2.382 0 0 .754-.242 2.475.922a8.64 8.64 0 0 1 4.5 0c1.71-1.164 2.464-.922 2.464-.922.484 1.24.18 2.154.09 2.382.573.63.922 1.432.922 2.415 0 3.457-2.104 4.219-4.106 4.44.315.27.607.822.607 1.665 0 1.204-.011 2.172-.011 2.464 0 .236.158.518.619.428A9 9 0 0 0 9 0Z"
+                  />
+                </svg>
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a href="https://unityroom.com/users/adapter" target="_blank" rel="noopener">
+                <span class="letter-icon" aria-hidden="true">U</span>
+                unityroom
+              </a>
+            </li>
+          </ul>
+          <div class="footer-bottom">
+            <p class="copyright">&copy; 2026 あだぷたー</p>
+            <a href="#top">ページの先頭へ ↑</a>
           </div>
         </div>
-      </section>
-      <section class="section fade-in">
-        <header class="section-heading">
-          <p class="section-label">SERVICE</p>
-          <h2 class="section-title">チケットで飲み会にチェックイン！</h2>
-        </header>
-        <div class="screens">
-          <img
-            src="assets/img/chekit-s1.webp"
-            alt="チケット一覧の画面"
-            width="450"
-            height="920"
-            loading="lazy"
-          /><img
-            src="assets/img/chekit-s2.webp"
-            alt="参加が決まったチケットの画面"
-            width="450"
-            height="920"
-            loading="lazy"
-          /><img
-            src="assets/img/chekit-s3.webp"
-            alt="チケットの詳細画面"
-            width="450"
-            height="920"
-            loading="lazy"
-          /><img
-            src="assets/img/chekit-s4.webp"
-            alt="チケット購入の画面"
-            width="450"
-            height="920"
-            loading="lazy"
-          /><img
-            src="assets/img/chekit-s5.webp"
-            alt="写真を撮る画面"
-            width="450"
-            height="920"
-            loading="lazy"
-          /><img
-            src="assets/img/chekit-s6.webp"
-            alt="アルバムの画面"
-            width="450"
-            height="920"
-            loading="lazy"
-          />
-        </div>
-        <ol class="grid grid--3">
-          <li class="panel">
-            <span class="panel__number">01</span>
-            <h3 class="panel__title">招待がチケットで届く</h3>
-            <img
-              class="shot"
-              src="assets/img/chekit-s2.webp"
-              alt="招待がチケットで届くの画面"
-              width="450"
-              height="920"
-              style="--ratio: 338 / 380"
-              loading="lazy"
-            />
-            <p class="panel__text">
-              飲み会がお店の写真つきのチケットで並び、参加決定のハンコで、参加状況がひと目で分かる。
-            </p>
-          </li>
-          <li class="panel">
-            <span class="panel__number">02</span>
-            <h3 class="panel__title">購入で参加が確定</h3>
-            <img
-              class="shot"
-              src="assets/img/chekit-s4.webp"
-              alt="購入で参加が確定の画面"
-              width="450"
-              height="920"
-              style="--ratio: 338 / 380"
-              loading="lazy"
-            />
-            <p class="panel__text">
-              日時・場所・金額を確認して購入すると、出欠の返事と支払いが同時に完了。送金も催促も要らず、返金ルールも事前に確認できる。
-            </p>
-          </li>
-          <li class="panel">
-            <span class="panel__number">03</span>
-            <h3 class="panel__title">当日は1人1枚撮影</h3>
-            <img
-              class="shot"
-              src="assets/img/chekit-s7.webp"
-              alt="当日は1人1枚撮影の画面"
-              width="450"
-              height="920"
-              style="--ratio: 338 / 380"
-              loading="lazy"
-            />
-            <p class="panel__text">
-              チケットを購入すると、撮影機能が自動で付与される。当日は1人1枚だけ撮影でき、その一枚が思い出になる。
-            </p>
-          </li>
-          <li class="panel">
-            <span class="panel__number">04</span>
-            <h3 class="panel__title">上にスワイプで投稿</h3>
-            <img
-              class="shot"
-              src="assets/img/chekit-s8.webp"
-              alt="上にスワイプで投稿の画面"
-              width="450"
-              height="920"
-              style="--ratio: 338 / 380"
-              loading="lazy"
-            />
-            <p class="panel__text">
-              撮った写真を上にスワイプすると、アルバムへ投稿できる。全員分の写真が、1つのアルバムにそろう。
-            </p>
-          </li>
-          <li class="panel">
-            <span class="panel__number">05</span>
-            <h3 class="panel__title">みんなの思い出が残る</h3>
-            <img
-              class="shot"
-              src="assets/img/chekit-s6.webp"
-              alt="みんなの思い出が残るの画面"
-              width="450"
-              height="920"
-              style="--ratio: 338 / 380"
-              loading="lazy"
-            />
-            <p class="panel__text">
-              投稿された写真は、イベントごとのアルバムにまとまり、参加者全員が見返せる。集金のためのチケットが、思い出に変わる。アプリを開く理由が増える。
-            </p>
-          </li>
-        </ol>
-      </section>
-      <section class="section fade-in">
-        <header class="section-heading">
-          <p class="section-label">VALUE</p>
-          <h2 class="section-title">提供価値と今後の展望</h2>
-        </header>
-        <h3 class="sub-title">01 提供価値</h3>
-        <div class="grid grid--3">
-          <div class="panel">
-            <p class="panel__label">幹事</p>
-            <h4 class="panel__title">集金の負担を減らし、楽しめる</h4>
-            <p class="panel__text">
-              催促の気まずさを抑え、自分も参加者に。集金は自分のお金と分け、イベント別に管理。
-            </p>
-          </div>
-          <div class="panel">
-            <p class="panel__label">参加者</p>
-            <h4 class="panel__title">支払いをスムーズに、思い出も残る</h4>
-            <p class="panel__text">
-              購入で完了し、気まずさ・払い忘れを解消。支出が事前にわかり、残高管理にも反映。写真・アルバムで、思い出がアプリに残る。
-            </p>
-          </div>
-          <div class="panel">
-            <p class="panel__label">ネット銀行</p>
-            <h4 class="panel__title">大学生との接点と利用機会が増える</h4>
-            <p class="panel__text">
-              飲み会・新歓から「大学生の口座」へ。写真・アルバムが、残高確認以外にもアプリを開く理由になる。
-            </p>
-          </div>
-        </div>
-        <h3 class="sub-title">02 今後の展望</h3>
-        <ol class="grid grid--3">
-          <li class="panel">
-            <span class="panel__number">01</span>
-            <p class="panel__label">入口</p>
-            <p class="panel__title">サービスで大学生と出会う</p>
-          </li>
-          <li class="panel">
-            <span class="panel__number">02</span>
-            <p class="panel__label">第一展望</p>
-            <p class="panel__title">「飲み会」から「大学生活のお金」へ</p>
-          </li>
-          <li class="panel">
-            <span class="panel__number">03</span>
-            <p class="panel__label">第二展望</p>
-            <p class="panel__title">気軽に相談できる関係へ</p>
-          </li>
-        </ol>
-        <div class="concept">
-          <p class="concept__text">学生の時から、自分の生活とお金を一緒に考えてきた銀行</p>
-        </div>
-      </section>
-      <nav class="pager" aria-label="ほかの作品">
-        <a class="pager__prev" href="wine.html"
-          >← <span class="pager__name">ワインのおとも</span><span class="pager__short">前の作品</span></a
-        ><a class="pager__list" href="index.html#works">作品一覧へ</a
-        ><a class="pager__next" href="picks.html"
-          ><span class="pager__name">Picks</span><span class="pager__short">次の作品</span> →</a
-        >
-      </nav>
-    </main>
-
-    <footer class="site-footer">
-      <div class="site-footer__inner">
-        <ul class="footer-links">
-          <li>
-            <a href="https://note.com/adap_tar" target="_blank" rel="noopener"
-              ><svg viewBox="0 0 18 18" aria-hidden="true">
-                <path
-                  d="M0 .113c3.467 0 8.215-.177 11.624-.088 4.574.117 6.292 2.11 6.35 7.03.058 2.783 0 10.752 0 10.752h-4.948c0-6.972.03-8.123 0-10.32-.059-1.933-.61-2.855-2.096-3.03-1.573-.177-5.981-.03-5.981-.03v13.38H0V.113Z"
-                /></svg
-              >note</a
-            >
-          </li>
-          <li>
-            <a href="https://x.com/adap_tar" target="_blank" rel="noopener"
-              ><svg viewBox="0 0 18 18" aria-hidden="true">
-                <path
-                  d="M10.482 7.621 17.04 0h-1.555L9.792 6.618 5.245 0H0l6.876 10.007L0 18h1.554l6.012-6.989L12.368 18h5.245L10.482 7.621ZM8.354 10.096l-.696-.997L2.114 1.17H4.5l4.474 6.399.696.997 5.816 8.317H13.1l-4.746-6.787Z"
-                /></svg
-              >X</a
-            >
-          </li>
-          <li>
-            <a href="https://www.pixiv.net/users/73699160" target="_blank" rel="noopener"
-              ><svg viewBox="0 0 18 18" aria-hidden="true">
-                <path
-                  fill-rule="evenodd"
-                  d="M3.705 0A3.72 3.72 0 0 0 0 3.705v10.59A3.72 3.72 0 0 0 3.705 18h10.59A3.72 3.72 0 0 0 18 14.295V3.705A3.72 3.72 0 0 0 14.295 0H3.705Zm1.337 4.099h.678a.27.27 0 0 1 .233.127l.564.878a4.63 4.63 0 1 1 .462 7.574v1.512a.277.277 0 0 1-.278.275H5.043a.277.277 0 0 1-.277-.275V4.375a.277.277 0 0 1 .276-.276Zm4.354 2.212a2.415 2.415 0 1 0-.002 4.832 2.415 2.415 0 0 0 .002-4.832Z"
-                /></svg
-              >pixiv</a
-            >
-          </li>
-          <li>
-            <a href="https://github.com/AdapteR8822" target="_blank" rel="noopener"
-              ><svg viewBox="0 0 18 18" aria-hidden="true">
-                <path
-                  d="M9 0a9 9 0 0 0-2.846 17.539c.45.085.615-.194.615-.433 0-.214-.008-.78-.012-1.53-2.503.543-3.031-1.208-3.031-1.208-.41-1.038-1.001-1.316-1.001-1.316-.815-.558.063-.546.063-.546.903.063 1.378.927 1.378.927.803 1.376 2.107.978 2.622.748.08-.582.312-.979.57-1.204-2-.225-4.1-.999-4.1-4.447 0-.983.349-1.785.926-2.415-.101-.228-.405-1.143.079-2.382 0 0 .754-.242 2.475.922a8.64 8.64 0 0 1 4.5 0c1.71-1.164 2.464-.922 2.464-.922.484 1.24.18 2.154.09 2.382.573.63.922 1.432.922 2.415 0 3.457-2.104 4.219-4.106 4.44.315.27.607.822.607 1.665 0 1.204-.011 2.172-.011 2.464 0 .236.158.518.619.428A9 9 0 0 0 9 0Z"
-                /></svg
-              >GitHub</a
-            >
-          </li>
-          <li>
-            <a href="https://unityroom.com/users/adapter" target="_blank" rel="noopener"
-              ><span class="letter-icon" aria-hidden="true">U</span>unityroom</a
-            >
-          </li>
-        </ul>
-        <div class="site-footer__bottom">
-          <p class="copyright">© 2026 あだぷたー</p>
-          <a href="#top">ページの先頭へ ↑</a>
-        </div>
-      </div>
-    </footer>
+      </footer>
+    </div>
+    <script src="js/main.js"></script>
   </body>
 </html>

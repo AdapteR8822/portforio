@@ -23,10 +23,10 @@ if ("IntersectionObserver" in window && !reduceMotion) {
 }
 
 /* ---------- 表示中の欄をヘッダーに示す（トップページ） ---------- */
-const navLinks = [...document.querySelectorAll('.site-nav a[href^="#"]')];
+const navLinks = [...document.querySelectorAll('.nav a[href^="#"]')];
 
 if (navLinks.length) {
-  const header = document.querySelector(".site-header");
+  const header = document.querySelector(".header");
   const sections = navLinks.map((link) => document.querySelector(link.hash));
   let clicked = false;
   let clickTimer = null;
@@ -67,12 +67,12 @@ if (navLinks.length) {
 }
 
 /* ---------- トップのスライドショー ---------- */
-const slideshow = document.querySelector(".slideshow");
+const slideshow = document.querySelector(".keyvisual");
 
 if (slideshow) {
   const INTERVAL = 5000;
-  const slides = [...slideshow.querySelectorAll(".slideshow__slide")];
-  const dots = [...slideshow.querySelectorAll(".slideshow__dots button")];
+  const slides = [...slideshow.querySelectorAll(".keyvisual-slide")];
+  const dots = [...slideshow.querySelectorAll(".keyvisual-dots button")];
   let current = 0;
   let timer = null;
 
@@ -115,9 +115,9 @@ if (slideshow) {
 const lightbox = document.querySelector(".lightbox");
 
 if (lightbox) {
-  const image = lightbox.querySelector(".lightbox__image");
-  const title = lightbox.querySelector(".lightbox__title");
-  const text = lightbox.querySelector(".lightbox__text");
+  const image = lightbox.querySelector(".lightbox-image");
+  const title = lightbox.querySelector(".lightbox-title");
+  const text = lightbox.querySelector(".lightbox-text");
 
   document.querySelectorAll("[data-lightbox]").forEach((link) => {
     link.addEventListener("click", (event) => {
@@ -130,7 +130,7 @@ if (lightbox) {
     });
   });
 
-  lightbox.querySelector(".lightbox__close").addEventListener("click", () => lightbox.close());
+  lightbox.querySelector(".lightbox-close").addEventListener("click", () => lightbox.close());
 
   // 画像の外側を押しても閉じる
   lightbox.addEventListener("click", (event) => {
