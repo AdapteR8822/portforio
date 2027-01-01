@@ -2,7 +2,7 @@
 
 /* あだぷたー Portfolio
    1. テーマ（色） 2. 基本 3. 共通部品 4. トップ 5. 作品ページ
-   6. その他の作品・404 7. タブレット 8. スマートフォン */
+   6. 404 7. タブレット 8. スマートフォン */
 
 /* ---------- 1. テーマ（色） ---------- */
 :root {
@@ -808,7 +808,7 @@ a.game-card:hover .text-link,
 
 .skill-groups {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 24px;
   margin-top: 28px;
 }
@@ -1333,59 +1333,7 @@ a.game-card:hover .text-link,
   display: none;
 }
 
-/* ---------- 6. その他の作品・404（other-works.html、404.html） ---------- */
-.lightbox {
-  width: 100%;
-  max-width: none;
-  height: 100%;
-  max-height: none;
-  padding: 20px;
-  border: 0;
-  background-color: #141414;
-  color: #ffffff;
-}
-
-.lightbox[open] {
-  display: grid;
-  place-items: center;
-}
-
-.lightbox-inner {
-  width: min(1040px, 100%, calc((100vh - 160px) * 16 / 9));
-}
-
-.lightbox-close {
-  padding: 8px 0;
-  border: 0;
-  background: none;
-  color: inherit;
-  font: 500 16px/1.5 var(--font-ja);
-  cursor: pointer;
-}
-
-.lightbox-image {
-  width: 100%;
-  margin: 8px 0 16px;
-  border-radius: 8px;
-}
-
-.lightbox-title {
-  font-size: 17px;
-  font-weight: 700;
-  line-height: 20px;
-}
-
-.lightbox-text {
-  margin-top: 16px;
-  color: #bdbdbd;
-  font-size: 16px;
-  line-height: 1.5;
-}
-
-.lightbox-text:empty {
-  display: none;
-}
-
+/* ---------- 6. 404（404.html） ---------- */
 .not-found {
   flex: 1 0 auto;
   display: flex;
@@ -1428,7 +1376,7 @@ a.game-card:hover .text-link,
   }
 
   .skill-groups {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .work-info-table {
