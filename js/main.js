@@ -110,30 +110,3 @@ if (slideshow) {
 
   start();
 }
-
-/* ---------- 拡大表示（ライトボックス） ---------- */
-const lightbox = document.querySelector(".lightbox");
-
-if (lightbox) {
-  const image = lightbox.querySelector(".lightbox-image");
-  const title = lightbox.querySelector(".lightbox-title");
-  const text = lightbox.querySelector(".lightbox-text");
-
-  document.querySelectorAll("[data-lightbox]").forEach((link) => {
-    link.addEventListener("click", (event) => {
-      event.preventDefault();
-      image.src = link.href;
-      image.alt = link.dataset.title;
-      title.textContent = link.dataset.title;
-      text.textContent = link.dataset.text || "";
-      lightbox.showModal();
-    });
-  });
-
-  lightbox.querySelector(".lightbox-close").addEventListener("click", () => lightbox.close());
-
-  // 画像の外側を押しても閉じる
-  lightbox.addEventListener("click", (event) => {
-    if (event.target === lightbox) lightbox.close();
-  });
-}
